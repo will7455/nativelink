@@ -20,11 +20,11 @@ prost = "0.12.4"
 uuid = { version = "1.8.0", features = ["v4"] }
 futures = "0.3.30"
 hashbrown = "0.14"
-lru = "0.12.3"
+lru = "0.16.3"
 parking_lot = "0.12.2"
 rand = "0.8.5"
 scopeguard = "1.2.0"
-tokio = { version = "1.37.0", features = ["sync", "rt", "parking_lot"] }
+tokio = { version = "1.38.2", features = ["sync", "rt", "parking_lot"] }
 tokio-stream = { version = "0.1.15", features = ["sync"] }
 tonic = { version = "0.11.0", features = ["gzip", "tls"] }
 tracing = "0.1.40"
